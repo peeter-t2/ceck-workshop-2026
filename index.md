@@ -25,7 +25,7 @@ The workshop will take place in the Max Planck Institute for Evolutionary Anthro
 
 | Time | Speaker | Talk |
 |---|---|---|
-| 09:30–<wbr>10:00 |  | Registration and coffee |
+| 09:30–<wbr>10:00 | Registration and coffee  | |
 | 10:00–<wbr>10:20 | **Richard McElreath** (MPI-EVA, Leipzig) <br> **Peeter Tinits** (MPI-EVA, Leipzig) | Welcome |
 | 10:20–<wbr>11:00 | **Peeter Tinits** (MPI-EVA, Leipzig) | Bibliographic Data and the Diffusion of Authors in Europe 1500-1800 |
 | 11:00–<wbr>11:40 | **Matı́as Cabello** (University Halle-Wittenberg) | The Growth of Science: Drivers, Barriers, and Future |
@@ -33,7 +33,7 @@ The workshop will take place in the Max Planck Institute for Evolutionary Anthro
 | 12:20–<wbr>13:20 | Lunch | |
 | 13:20–<wbr>14:00 | **Ramona Roller** (Utrecht University) | Information Transmission during the European Reformation: the Role of Neighborhood Relations and Time-respecting Paths |
 | 14:00–<wbr>14:40 | **Hans Joachim Voth** (University of Zurich) | TBA |
-| 14:40–<wbr>15:10 | Break | |
+| 14:40–<wbr>15:10 | Coffee | |
 | 15:10–<wbr>15:50 | **Malte Vogl** (Berlin-Brandenburgische Akademie der Wissenschaften) <br> **Raphael Schlattman** (Berlin Technical University) | Aspects of Modelling Knowledge Dynamics for Historical Research |
 | 15:50–<wbr>16:30 | **Iiro Tiihonen** (Helsinki University) | Counting the zeroes: Reconstructing the missing part of the English Short Title Catalogue |
 
