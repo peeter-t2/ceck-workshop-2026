@@ -34,8 +34,8 @@ The workshop will take place in the Max Planck Institute for Evolutionary Anthro
 | 13:20–<wbr>14:00 | **Ramona Roller** (Utrecht University) | Information Transmission during the European Reformation: the Role of Neighborhood Relations and Time-respecting Paths |
 | 14:00–<wbr>14:40 | **Hans Joachim Voth** (University of Zurich) | TBA |
 | 14:40–<wbr>15:10 | Break | |
-| 15:10–<wbr>15:40 | **Malte Vogl** (Berlin-Brandenburgische Akademie der Wissenschaften) <br> **Raphael Schlattman** (Berlin Technical University) | Aspects of Modelling Knowledge Dynamics for Historical Research |
-| 15:40–<wbr>16:20 | **Iiro Tiihonen** (Helsinki University) | Counting the zeroes: Reconstructing the missing part of the English Short Title Catalogue |
+| 15:10–<wbr>15:50 | **Malte Vogl** (Berlin-Brandenburgische Akademie der Wissenschaften) <br> **Raphael Schlattman** (Berlin Technical University) | Aspects of Modelling Knowledge Dynamics for Historical Research |
+| 15:50–<wbr>16:30 | **Iiro Tiihonen** (Helsinki University) | Counting the zeroes: Reconstructing the missing part of the English Short Title Catalogue |
 
 | 18:00 | Dinner |   |
 
