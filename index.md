@@ -32,7 +32,7 @@ The workshop will take place in the Max Planck Institute for Evolutionary Anthro
 | 11:40–<wbr>12:20 | **Julius Koschnick** (University of Southern Denmark) | Did a Feedback Mechanism between Propositional and Prescriptive Knowledge Create Modern Growth? |
 | 12:20–<wbr>13:20 | Lunch | |
 | 13:20–<wbr>14:00 | **Ramona Roller** (Utrecht University) | Information Transmission during the European Reformation: the Role of Neighborhood Relations and Time-respecting Paths |
-| 14:00–<wbr>14:40 | **Hans Joachim Voth** (University of Zurich) | TBA |
+| 14:00–<wbr>14:40 | **Hans Joachim Voth** (University of Zurich) | Cultural Innovation and Past Knowledge: Time-Locked LLMs and Historical Images |
 | 14:40–<wbr>15:10 | Coffee | |
 | 15:10–<wbr>15:50 | **Malte Vogl** (Berlin-Brandenburgische Akademie der Wissenschaften) <br> **Raphael Schlattman** (Berlin Technical University) | Aspects of Modelling Knowledge Dynamics for Historical Research |
 | 15:50–<wbr>16:30 | **Iiro Tiihonen** (Helsinki University) | Counting the zeroes: Reconstructing the missing part of the English Short Title Catalogue |
@@ -42,8 +42,8 @@ The workshop will take place in the Max Planck Institute for Evolutionary Anthro
 ### December 4, 2026
 
 | Time | Speaker | Talk |
-| 10:00–<wbr>10:40 | **Eetu Mäkelä** (Helsinki University)  | TBA |
-| 10:40–<wbr>11:20 | **Anne Kandler** (MPI-EVA, Leipzig) | TBA |
+| 10:00–<wbr>10:40 | **Eetu Mäkelä** (Helsinki University)  | Between the phenomenon and the data, there be dragons |
+| 10:40–<wbr>11:20 | **Anne Kandler** (MPI-EVA, Leipzig) | First-name Distributions in Human Populations |
 | 11:20–<wbr>12:00 | **Bret Beheim** (MPI-EVA, Leipzig) | The Forces of Cultural Change and the Death of Latin |
 | 12:00–<wbr>13:00 | Lunch | |
 | 13:00–<wbr>15:00 | Discussion | 
